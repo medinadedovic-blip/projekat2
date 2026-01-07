@@ -1,0 +1,53 @@
+.fun-zone-container {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.ipi-title {
+  font-family: "Times New Roman", Times, serif;
+  color: #3C52B7;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.cards-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.fun-card {
+  background-color: #6A7BC9;
+  width: 300px;
+  padding: 30px;
+  border-radius: 15px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.fun-card:hover {
+  transform: translateY(-10px);
+  background-color: #192970;
+}
+
+.icon { font-size: 50px; margin-bottom: 15px; }
+
+.fun-card h2 {
+  font-family: "Times New Roman", Times, serif;
+  margin-bottom: 15px;
+}
+
+.btn-open {
+  background-color: #DEE2F4;
+  color: #3C52B7;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}

@@ -1,0 +1,16 @@
+<div class="water-box">
+  <h4> Hidratacija</h4>
+  
+  <div class="progress-container">
+    <div class="progress-bar" [style.width.%]="percentage"></div>
+  </div>
+  
+  <p class="status-text">{{ cupsDrank }} / {{ goal }} čaša</p>
+
+  <div class="controls">
+    <button (click)="removeCup()" class="btn-minus">-</button>
+    <button (click)="addCup()" class="btn-plus">+</button>
+  </div>
+  
+  <p *ngIf="percentage >= 100" class="goal-reached">Cilj postignut!</p>
+</div>

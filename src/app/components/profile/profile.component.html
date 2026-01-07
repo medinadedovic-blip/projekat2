@@ -1,0 +1,40 @@
+<div class="profile-page">
+  <div class="header-banner">
+    <h1>Dobrodošli nazad, {{ user.firstName || 'korisniče' }}!</h1>
+    <p>Ovdje možeš urediti svoje podatke i vidjeti šta si zadnje radio/la.</p>
+  </div>
+
+  <div class="profile-layout">
+    <div class="profile-card">
+      <h3>Osnovni podaci</h3>
+      
+      <div class="form-group">
+        <label>Ime</label>
+        <input type="text" name="firstName" [(ngModel)]="user.firstName">
+      </div>
+
+      <div class="form-group">
+        <label>Prezime</label>
+        <input type="text" name="lastName" [(ngModel)]="user.lastName">
+      </div>
+
+      <div class="form-group checkbox">
+        <input type="checkbox" [(ngModel)]="user.isStudent" id="studentCheck">
+        <label for="studentCheck">Ja sam student</label>
+      </div>
+
+      <button class="btn-save" (click)="saveProfile()">Sačuvaj Profil</button>
+    </div>
+
+    <div class="activity-card">
+      <h3>Zadnje aktivnosti</h3>
+      <ul class="activity-list">
+        <li *ngFor="let activity of lastActivities">{{ activity }}</li>
+      </ul>
+      
+      <div class="student-badge" *ngIf="user.isStudent">
+         Status: Student je potvrđen
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,23 @@
+<div class="meal-box">
+  <h4>Planer Obroka</h4>
+  
+  <div class="input-group">
+    <label>Doručak:</label>
+    <input type="text" [(ngModel)]="meals.dorucak" placeholder="Šta jedeš ujutru?">
+  </div>
+
+  <div class="input-group">
+    <label>Ručak:</label>
+    <input type="text" [(ngModel)]="meals.rucak" placeholder="Glavni obrok...">
+  </div>
+
+  <div class="input-group">
+    <label>Večera:</label>
+    <input type="text" [(ngModel)]="meals.vecera" placeholder="Lagani obrok...">
+  </div>
+
+  <div class="actions">
+    <button class="save-btn" (click)="saveMeals()">Sačuvaj Plan</button>
+    <button class="clear-btn" (click)="clearPlan()">Obriši</button>
+  </div>
+</div>

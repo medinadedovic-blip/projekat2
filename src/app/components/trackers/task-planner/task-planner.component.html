@@ -1,0 +1,17 @@
+<div class="task-box">
+  <h4> Današnji zadaci</h4>
+  
+  <div class="input-area">
+    <input type="text" [(ngModel)]="newTaskText" (keyup.enter)="addTask()" placeholder="Dodaj novi zadatak...">
+    <button (click)="addTask()">Dodaj</button>
+  </div>
+
+  <ul class="task-list">
+    <li *ngFor="let task of tasks; let i = index" [class.done]="task.completed">
+      <span (click)="toggleTask(i)">{{ task.text }}</span>
+      <button class="delete-btn" (click)="deleteTask(i)">✕</button>
+    </li>
+  </ul>
+  
+  <p class="empty-msg" *ngIf="tasks.length === 0">Nema planiranih zadataka za danas.</p>
+</div>

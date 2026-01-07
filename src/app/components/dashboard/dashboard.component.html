@@ -1,0 +1,30 @@
+<div class="dashboard-wrapper">
+  <h1>Moj Personal Dashboard</h1>
+  <button (click)="toggleDarkMode()" class="theme-btn">
+  Tamni mod / Svijetli mod
+</button>
+ 
+
+  <div class="grid-container">
+    <div *ngFor="let t of allTrackers" 
+         (click)="toggleTracker(t)" 
+         [class.selected]="t.active" 
+         class="tracker-card">
+      
+      <h3>{{t.name}}</h3>
+
+      <div *ngIf="t.active" class="module-content" (click)="$event.stopPropagation()">
+        <hr>
+        
+        <app-habit-tracker *ngIf="t.name === 'Habit Tracker'"></app-habit-tracker>
+        <app-water-intake *ngIf="t.name === 'Water Intake'"></app-water-intake>
+        <app-sleep-tracker *ngIf="t.name === 'Sleep Tracker'"></app-sleep-tracker>
+        <app-meal-planner *ngIf="t.name === 'Meal Planner'"></app-meal-planner>
+        <app-task-planner *ngIf="t.name === 'Task Planner'"></app-task-planner>
+        
+        <app-student-fun *ngIf="t.name === 'Student Fun Zone'"></app-student-fun>
+
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,24 @@
+<div class="fun-zone-container">
+  <h1 class="ipi-title">Student Fun Zone</h1>
+  <p class="ipi-subtitle">Izaberi interaktivni alat za učenje i zabavu:</p>
+
+  <div class="cards-grid">
+    <div class="fun-card" (click)="openTool('vision-board')">
+      <h2>Vision Board</h2>
+      <p>Organizuj svoje misli i ciljeve na digitalnoj ploči.</p>
+      <button class="btn-open">OTVORI</button>
+    </div>
+
+    <div class="fun-card" (click)="openTool('kviz')">
+      <h2>IPI Kviz</h2>
+      <p>Provjeri znanje kroz interaktivna pitanja.</p>
+      <button class="btn-open">ZAPOČNI</button>
+    </div>
+
+    <div class="fun-card" (click)="openTool('whiteboard')">
+      <h2>Whiteboard</h2>
+      <p>Crtaj, piši i spremaj svoje radove kao slike.</p>
+      <button class="btn-open">CRTAJ</button>
+    </div>
+  </div>
+</div>

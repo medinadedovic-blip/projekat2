@@ -1,0 +1,7 @@
+<div class="habit-box">
+  <h4>Moje dnevne navike</h4>
+  <div *ngFor="let h of habits" class="habit-item">
+    <input type="checkbox" [checked]="h.completed" (change)="toggleHabit(h)">
+    <span [class.done]="h.completed">{{ h.name }}</span>
+  </div>
+</div>

@@ -1,0 +1,13 @@
+<div class="sleep-box">
+  <h4>Kvalitet sna</h4>
+  <p>Unesi koliko si sati spavao/la sinoć:</p>
+  
+  <div class="input-group">
+    <input type="number" [(ngModel)]="hoursSlept" min="1" max="24">
+    <button (click)="saveSleep()">Snimi</button>
+  </div>
+
+  <div class="history-list" *ngIf="sleepHistory.length > 0">
+    <small>Zadnjih par noći: {{ sleepHistory.slice(-4).join(', ') }} h</small>
+  </div>
+</div>

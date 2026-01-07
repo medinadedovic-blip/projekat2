@@ -1,0 +1,33 @@
+.sleep-box {
+  text-align: center;
+  padding: 10px;
+}
+
+.input-group {
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+input {
+  width: 60px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+button {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.history-list {
+  color: #666;
+  font-style: italic;
+  font-size: 0.85rem;
+}

@@ -1,0 +1,61 @@
+.profile-page { 
+  padding: 2rem; 
+  max-width: 1000px;
+   margin: 0 auto; }
+
+
+
+.profile-layout { 
+  display: grid; 
+  grid-template-columns: 1fr 1fr; 
+  gap: 2rem; }
+
+.profile-card, .activity-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.form-group { margin-bottom: 1.5rem; }
+.form-group label { 
+  display: block; 
+  margin-bottom: 0.5rem; 
+  font-weight: 600; 
+  color: #444; }
+.form-group input[type="text"] {
+  width: 100%; 
+  padding: 0.8rem; 
+  border: 1px solid #ddd; 
+  border-radius: 0.5rem;
+}
+
+.btn-save {
+  width: 100%; 
+  padding: 1rem; 
+  background: #1a07a4; 
+  color: white;
+  border: none; 
+  border-radius: 0.5rem; 
+  cursor: pointer; 
+  font-weight: bold;
+}
+
+.activity-list { 
+  list-style: none; 
+  padding: 0; }
+.activity-list li {
+  padding: 1rem 0; 
+  border-bottom: 1px solid #f0f0f0; 
+  color: #666;
+}
+
+.student-badge {
+  margin-top: 2rem; 
+  padding: 1rem; 
+  background: #e1f5fe;
+  color: #0288d1; 
+  border-radius: 0.5rem; 
+  font-weight: bold; 
+  text-align: center;
+}

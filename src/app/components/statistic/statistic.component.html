@@ -1,0 +1,50 @@
+<div class="stat-wrapper">
+  <h2>Statistika</h2>
+  
+  <button class="pdf-btn" (click)="exportStatistika()">
+   Preuzmi PDF Statistiku
+  </button>
+
+  <div #pdfContent class="stat-content-to-print">
+    
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h3>Voda</h3>
+        <p class="big-num">{{ waterAmount }} čaša</p>
+      </div>
+      <div class="stat-card">
+        <h3>Zadaci</h3>
+        <p class="big-num">{{ taskCount }} aktivnih</p>
+      </div>
+    </div>
+
+    <div class="chart-container">
+      <canvas #myChart></canvas>
+    </div>
+
+    <div class="history-table">
+      <h3>Pregled unosa</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Kategorija</th>
+            <th>Vrijednost</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Spavanje</td>
+            <td>{{ sleepData.length }} zapisa</td>
+            <td>{{ sleepData.length > 0 ? 'Aktivno' : 'Nema unosa' }}</td>
+          </tr>
+          <tr>
+            <td>Voda</td>
+            <td>{{ waterAmount }} čaša</td>
+            <td>{{ waterAmount >= 8 ? 'Cilj ispunjen!' : 'Pij više vode' }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div> </div>
